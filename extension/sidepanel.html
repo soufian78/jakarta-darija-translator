@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Darija Translator</title>
+    <style>
+        body { font-family: system-ui, sans-serif; margin: 12px; }
+        textarea { width: 100%; box-sizing: border-box; height: 110px; }
+        button { margin: 8px 0; padding: 6px 14px; cursor: pointer; }
+        #result { direction: rtl; font-size: 20px; line-height: 1.6; padding: 10px;
+            border: 1px solid #8884; border-radius: 6px; min-height: 40px; white-space: pre-wrap; }
+        #status { color: #c0392b; min-height: 1.2em; font-size: 13px; }
+        details { margin-top: 16px; }
+        input { width: 100%; box-sizing: border-box; margin: 3px 0 8px; padding: 4px; }
+    </style>
+</head>
+<body>
+<textarea id="input" placeholder="Text to translate…"></textarea>
+<button id="go">Translate</button>
+<div id="status"></div>
+<div id="result"></div>
+
+<details>
+    <summary>Settings</summary>
+    <label>Endpoint</label>
+    <input id="baseUrl" value="http://localhost:8080/api/translate">
+    <label>Username</label>
+    <input id="user">
+    <label>Password</label>
+    <input id="pass" type="password">
+    <button id="save">Save</button>
+</details>
+
+<script src="sidepanel.js"></script>
+</body>
+</html>
